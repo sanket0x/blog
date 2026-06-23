@@ -12,7 +12,7 @@ This blog serves as instructional resource for building a simple todo list appli
 
 We’ll be building a todo app with basic crud operation on todo list items. Additionally we’ll have option to mark an item as completed or revert back to incomplete.
 
-**TLDR**: Here is the [GitHub Link](https://github.com/San-B-09/todo_app_mux) for the complete code.
+**TLDR**: Here is the [GitHub Link](https://github.com/sanket0x/todo_app_mux) for the complete code.
 
 ---
 
@@ -149,7 +149,7 @@ Now the only thing left in our db layer is adding `mongoService` methods, comple
 
 Here we’ve simple `AddItemToDb` method that takes item as string, creates `TodoListItem` model with item passed in argument and add same to the db. We return error in this method incase any error is incurred while adding todo list item to db. In `AddItemToDb`, `defaultDb` and `todoListCollection` are db and collection names defined in `constants.go` under mongo layer.
 
-I’ve added only one mongo methods as sample while you can find implementation for all methods [here](https://github.com/San-B-09/todo_app_mux/blob/master/db/mongo/todoItem.go).
+I’ve added only one mongo methods as sample while you can find implementation for all methods [here](https://github.com/sanket0x/todo_app_mux/blob/master/db/mongo/todoItem.go).
 ```go
 package mongo
 
@@ -231,7 +231,7 @@ We’ve defined a `todoItem.go` under `standard` directory in domain where we’
 
 We have a method `AddItemToList` that takes `item` as argument and calls db layer to add item to db. Here we’ve also added an additional check to check if item received to domain function is empty and returned error accordingly.
 
-I’ve added only one domain methods as sample while you can find implementation for all methods [here](https://github.com/San-B-09/todo_app_mux/blob/master/domain/standard/todoItem.go).
+I’ve added only one domain methods as sample while you can find implementation for all methods [here](https://github.com/sanket0x/todo_app_mux/blob/master/domain/standard/todoItem.go).
 ```go
 package standard
 
@@ -407,7 +407,7 @@ func (s *webService) addBasicRoutes(router *mux.Router) {
 
 These routed functions registered against the application endpoints are defined in `todoItem.go`. We’ve a webservice method `AddItem` that reads item passed in request body and calls domain layer to add the item to todo list.
 
-I’ve added only one webservice methods as sample while you can find for all methods implementation [here](https://github.com/San-B-09/todo_app_mux/blob/master/webservice/todoItem.go).
+I’ve added only one webservice methods as sample while you can find for all methods implementation [here](https://github.com/sanket0x/todo_app_mux/blob/master/webservice/todoItem.go).
 ```go
 package webservice
 
@@ -479,7 +479,7 @@ func main() {
 And Tada!! You’re done.
 Start your server, play around with the todo list and feel free to make any additional/enhancements as per you’re requirements.
 
-**You can find the complete code [here](https://github.com/San-B-09/todo_app_mux).**
+**You can find the complete code [here](https://github.com/sanket0x/todo_app_mux).**
 
 > *Note: Complete code has some additional enhancements for logging. Here we are generated a new request id every time some http request comes to the server and same is logged while logging context. This way we can track the request logs throughout all layers.*
 
