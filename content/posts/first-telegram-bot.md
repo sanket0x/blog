@@ -115,7 +115,7 @@ def respond():
     # the first time you chat with the bot AKA the welcoming message
     if '/start' in text:
         bot_welcome = """
-        Hi, I'm the base bot.\nWanna know more about my source code ??\nHop onto this link: https://github.com/San-B-09/Telegram-Bot-Base
+        Hi, I'm the base bot.\nWanna know more about my source code ??\nHop onto this link: https://github.com/sanket0x/Telegram-Bot-Base
         """
         bot.sendMessage(
             chat_id=chat_id, 
@@ -195,7 +195,7 @@ def respond():
     # the first time you chat with the bot AKA the welcoming message
     if '/start' in text:
         bot_welcome = """
-        Hi, I'm the base bot.\nWanna know more about my source code ??\nHop onto this link: https://github.com/San-B-09/Telegram-Bot-Base
+        Hi, I'm the base bot.\nWanna know more about my source code ??\nHop onto this link: https://github.com/sanket0x/Telegram-Bot-Base
         """
         bot.sendMessage(
             chat_id=chat_id, 
@@ -340,7 +340,7 @@ I hope you had fun building your first Telegram bot.
 
 **Hop onto complete source code here.**
 
-{{< github repo="San-B-09/Telegram-Bot-Base" >}}
+{{< github repo="sanket0x/Telegram-Bot-Base" >}}
 
 ---
 

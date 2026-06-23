@@ -229,7 +229,7 @@ Deployment for all telegram bots follow similar set of instructions for local ho
 
 **Hop onto complete source code here.**
 
-{{< github repo="San-B-09/Telegram-YT-Downloader" >}}
+{{< github repo="sanket0x/Telegram-YT-Downloader" >}}
 
 # References
 - [Python Telegram Bot documentation](https://python-telegram-bot.readthedocs.io/en/stable/index.html)
